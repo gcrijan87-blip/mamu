@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6 Months of Us</title>
+    <style>
+        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #fff0f3; color: #333; }
+        section { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; text-align: center; }
+
+        /* Page 1: Hero */
+        .hero { background: linear-gradient(135deg, #ff9aa2, #ffb7b2); color: white; }
+        .photo-frame { width: 300px; height: 300px; background: white; border-radius: 20px; margin-bottom: 20px; animation: fadeIn 2s ease-in; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        
+        /* Page 2: Letter */
+        .letter { line-height: 1.6; max-width: 600px; }
+        h2 { color: #d64933; }
+
+        /* Page 3: Heart Animation */
+        .heart { width: 100px; height: 100px; background: red; position: relative; transform: rotate(-45deg); animation: beat 1s infinite; }
+        .heart::before, .heart::after { content: ''; width: 100px; height: 100px; background: red; border-radius: 50%; position: absolute; }
+        .heart::before { top: -50px; left: 0; }
+        .heart::after { left: 50px; top: 0; }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes beat { 0%, 100% { transform: scale(1) rotate(-45deg); } 50% { transform: scale(1.2) rotate(-45deg); } }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="photo-frame">
+            <!-- Replace with your image URL -->
+            <img src="your-photo.jpg" alt="Us" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+        <h1>6 Months & Forever to Go</h1>
+        <p>Scroll down to see my promise to you</p>
+    </section>
+
+    <section class="letter">
+        <h2>My Dearest Tanisha,</h2>
+        <p>Six months ago, our journey began, and it has been the most beautiful part of my life. I want you to know that this isn't just about dating or passing time. My vision for us is a lifetime.</p>
+        <p>I see you as my partner in everything—the one I want to build a future with, get married to, and grow alongside. I know long distance is hard; the waiting and the missing are heavy, but they only prove how worth it you are.</p>
+        <p>Let’s continue to push through the struggles, support each other’s dreams, and become the reason for our mutual success. You are my home, no matter how many miles are between us.</p>
+    </section>
+
+    <section>
+        <div class="heart"></div>
+        <p style="margin-top: 50px;">Always yours.</p>
+    </section>
+
+</body>
+</html>
